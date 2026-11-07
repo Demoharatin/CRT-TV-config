@@ -1,0 +1,13 @@
+
+
+sudo pacman -S mpv yt-dlp xclip  # Для Arch,
+sudo dnf install mpv yt-dlp xclip # Для Fedora,
+sudo apt install mpv yt-dlp xclip # Для Ubuntu,
+
+
+бінд win+v:
+mpv "$(xclip -o -selection clipboard)"
+
+
+sh -c 'mpv "$(xclip -o -selection clipboard)"'
+sh -c 'flatpak run io.github.celluloid_player.Celluloid "$(xclip -o -selection clipboard)"'
